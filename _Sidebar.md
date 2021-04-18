@@ -16,3 +16,5 @@
 [第6周第3小组周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)  
 [第6周第4小组周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Navigation-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC4%E5%B0%8F%E7%BB%84%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)  
 [第6周第5小组周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Background-Management-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC5%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)  
+#### 第七周
+[第7周第1小组周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Data-Collection-Subsystem/wiki/%E7%AC%AC7%E5%91%A8%E7%AC%AC1%E7%BB%84%E5%91%A8%E8%AE%B0)  
