@@ -8,6 +8,6 @@
 [第五周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC%E4%BA%94%E5%91%A8%E5%91%A8%E8%AE%B0)  
 [第六周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC%E5%85%AD%E5%91%A8%E5%91%A8%E8%AE%B0)  
 [第七周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC%E4%B8%83%E5%91%A8%E5%91%A8%E8%AE%B0)  
-[第八周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC%E5%85%AB%E5%91%A8%E5%91%A8%E8%AE%B0)
+[第八周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC%E5%85%AB%E5%91%A8%E5%91%A8%E8%AE%B0)  
 [第九周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Repository-for-Documents/wiki/%E7%AC%AC9%E5%91%A8%E5%91%A8%E8%AE%B0)
 
